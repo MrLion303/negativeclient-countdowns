@@ -1,12 +1,18 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-01T21:18:12.263Z",
+  "updatedAt": "2026-12-02T02:33:27.903Z",
   "countdowns": [
     {
       "id": "game-or-trick",
       "name": "GAME OR TRICK: 1 de noviembre 21 UTC",
       "endAtUtc": "2026-11-01T22:00:00Z",
       "active": true
+    },
+    {
+      "id": "trailer-overland",
+      "name": "Tráiler OVERLAND",
+      "endAtUtc": "2026-12-20T21:00:00Z",
+      "active": false
     }
   ]
 }
