@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T06:19:16.497Z",
+  "updatedAt": "2026-12-26T06:19:18.659Z",
   "countdowns": [
     {
       "id": "game-or-trick",
@@ -18,7 +18,7 @@
       "id": "overland",
       "name": "OVERLAND",
       "endAtUtc": "2027-01-31T21:00:00Z",
-      "active": false
+      "active": true
     }
   ]
 }
